@@ -38,7 +38,7 @@
     "eslint": "^9.18.0",
     "eslint-config-next": "16.4.2",
     "jsdom": "^31.0.1",
-    "postcss": "^8.5.29",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.3",
     "typescript": "^6.0.3",
     "vitest": "^5.1.0"
